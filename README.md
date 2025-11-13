@@ -1,10 +1,6 @@
-Sistema de Vendas
+Desenvolvido com Spring Boot e Angular.
 
-Este é um sistema de vendas desenvolvido com Spring Boot e Angular.
-
-Pré-requisitos
-
-Antes de começar, você precisará ter instalado em sua máquina:
+Pré-requisitos:
 
 - Java JDK (versão 11 ou superior)
 - Maven
@@ -24,34 +20,16 @@ Passo 2: Configurar o Banco de Dados
 
 O H2 é um banco de dados em memória por padrão, e você não precisa instalar nada além do driver.
 
-### Passo 3: Conectar ao H2
+Configuração do Projeto:
 
-1. Execute o H2 com o seguinte comando no terminal:
-   ```bash
-   java -jar h2*.jar
-
-Acesse o console do H2 através do navegador: http://localhost:8082.
-Use as seguintes configurações para se conectar:
-JDBC URL: jdbc:h2:mem:sistemavendas
-Username: admin
-Password: 123456
-
-
-Configuração do Projeto
-
-Clonar o Repositório
 Clone este repositório em sua máquina:
 
-git clone https://github.com/yuri-Lobo/sistema-de-vendas.git
+git clone https://github.com/yuri-Lobo/teste-sigep.git
 
-Compile e execute o projeto utilizando Maven:
+Execute a Aplicação Front-end
+Navegue até o diretório do front-end 
 
-mvn spring-boot:run
-
-Executar a Aplicação Frontend
-Navegue até o diretório do frontend 
-
-cd sistema-vendas-front
+cd \teste-sigep
 
 Instale as dependências do Angular:
 
@@ -61,7 +39,19 @@ Execute a aplicação Angular:
 
 ng serve
 
+Execute a Aplicação Back-end
+- Abrir o backend em uma IDE de preferência
+- Importar o projeto Maven
 
-A aplicação estará disponível em http://localhost:4200.
+Selecionar a pasta raiz do projeto "teste-sigep"
+
+Rodar o backend da aplicação, onde será iniciado o banco de dados do Sistema. 
+Banco H2 utilizado para armazenamento em memória.
+
+
+A aplicação estará disponível em http://localhost:4200
+
+
+
 
 
